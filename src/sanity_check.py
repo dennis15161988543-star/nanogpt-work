@@ -112,7 +112,7 @@ def main() -> None:
         print("  未检测到 data/train.bin，使用随机张量构造单 Batch。")
 
     model.train()
-    optimizer = model.configure_optimizers(learning_rate=3e-3, weight_decay=0.0)
+    optimizer = model.configure_optimizers(learning_rate=1e-3, weight_decay=0.0)
     for step in range(1, 121):
         optimizer.zero_grad(set_to_none=True)
         _, loss = model(bx, by)

@@ -1,0 +1,21 @@
+{
+    "exp_id": "exp02_drop02",
+    "description": "受控对照：仅将dropout从0.0调整为0.2，其余配置完全一致",
+    "seed": 42,
+    "vocab_size": 66,
+    "block_size": 256,
+    "n_layer": 4,
+    "n_head": 4,
+    "n_embd": 256,
+    "dropout": 0.2,
+    "batch_size": 64,
+    "max_iters": 2500,
+    "eval_interval": 100,
+    "step_log_interval": 10,
+    "eval_train_batches": 32,
+    "learning_rate": 0.001,
+    "min_lr": 0.0001,
+    "warmup_iters": 150,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0
+}
