@@ -1,0 +1,40 @@
+{
+  "dataset_name": "Tiny Shakespeare",
+  "source_url": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+  "raw_file_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+  "encoding": "utf-8",
+  "newline_normalized": "\\n",
+  "dedup_policy": "保留剧本原始连贯顺序，不做打乱去重；已检查段落重复统计",
+  "total_chars": 1115394,
+  "total_lines": 40001,
+  "total_paragraphs": 7222,
+  "unique_paragraphs": 7148,
+  "vocab_size": 66,
+  "unk_token": "<UNK>",
+  "splits": {
+    "train": {
+      "start_idx": 0,
+      "end_idx": 1003857,
+      "num_chars": 1003857,
+      "ratio": 0.900002,
+      "oov_count": 0,
+      "oov_chars": []
+    },
+    "val": {
+      "start_idx": 1003857,
+      "end_idx": 1059682,
+      "num_chars": 55825,
+      "ratio": 0.05005,
+      "oov_count": 0,
+      "oov_chars": []
+    },
+    "test": {
+      "start_idx": 1059682,
+      "end_idx": 1115394,
+      "num_chars": 55712,
+      "ratio": 0.049948,
+      "oov_count": 0,
+      "oov_chars": []
+    }
+  }
+}
